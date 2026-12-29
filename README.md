@@ -1,5 +1,47 @@
+![Banner SI-MUKTI: peta spasial residu marmer di layar desktop dan halaman verifikasi paspor digital di layar ponsel](docs/readme/banner.png)
+
 # 📁 Struktur Folder Proyek LKTIN TIM Salma
 **Karya Tulis Ilmiah: MARBLECHAIN / SI-MUKTI Tulungagung (LKTIN UNIMED 2026)**
+
+## 🖥️ Tampilan Aplikasi
+
+Gambar di halaman ini diambil langsung dari aplikasi web SI-MUKTI ([`apps/web`](apps/web/README.md)). Semua nama, angka, nomor paspor, dan sertifikat di dalamnya adalah **data contoh prototipe**, bukan data lapangan atau dokumen resmi.
+
+**Paspor digital produk.** Pembeli membuka halaman verifikasi dari kode QR untuk melihat asal batu, hasil uji mutu, dan linimasa rantai pasoknya. Pengrajin mengelola paspor produknya lewat ponsel.
+
+![Halaman verifikasi paspor wastafel marmer di peramban, didampingi daftar paspor produk pengrajin di ponsel](docs/readme/paspor-digital.png)
+
+**Dipakai dari ponsel.** Dari kiri ke kanan: beranda, formulir setor residu, filter radius peta, dan telemetri sirkularitas.
+
+![Empat layar ponsel SI-MUKTI: beranda, formulir setor residu limbah marmer, filter radius spasial, dan telemetri sirkularitas](docs/readme/aplikasi-hp.png)
+
+Peta: © kontributor [OpenStreetMap](https://www.openstreetmap.org/copyright). Foto: Unsplash.
+
+<details>
+<summary><strong>Memperbarui Gambar README</strong></summary>
+
+Perlu Node.js, pnpm, Google Chrome, dan koneksi internet untuk memuat ubin peta, foto, dan fon. Tidak perlu basis data atau berkas `.env`.
+
+1. Bangun dan jalankan web di port 4102:
+
+   ```bash
+   pnpm install --filter "@si-mukti/web"
+   pnpm --filter "@si-mukti/web" build
+   pnpm --filter "@si-mukti/web" exec next start -p 4102
+   ```
+
+2. Di terminal lain, buat ulang gambarnya:
+
+   ```bash
+   npm install --prefix scripts/readme --no-package-lock
+   node scripts/readme/render.mjs
+   ```
+
+Hasilnya menimpa berkas di `docs/readme/`. Bila memakai port lain, isi variabel `README_BASE_URL`. Skripnya ada di [`scripts/readme/render.mjs`](scripts/readme/render.mjs).
+
+</details>
+
+---
 
 Folder ini telah dirapikan ke dalam 5 kategori fungsional untuk memudahkan pengerjaan, revisi, dan persiapan berkas lomba:
 
