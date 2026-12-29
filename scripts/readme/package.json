@@ -1,0 +1,12 @@
+{
+  "name": "si-mukti-readme-mockup",
+  "private": true,
+  "type": "module",
+  "description": "Pembuat gambar mockup README SI-MUKTI (sengaja di luar workspace pnpm)",
+  "scripts": {
+    "render": "node render.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "1.56.1"
+  }
+}
